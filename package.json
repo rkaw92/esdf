@@ -20,7 +20,7 @@
     "sourcing"
   ],
   "dependencies": {
-    "uuid": "1.4.x",
+    "uuid": "14.0.x",
     "when": "3.7.x",
     "eventemitter2": "0.4.x"
   },
